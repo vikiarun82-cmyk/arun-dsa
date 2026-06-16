@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Arun DSA — Pattern Sheet</title>
+<meta name="description" content="Track your DSA prep, pattern by pattern." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark">{ }</span>
+      <span class="brand-name">Arun<span class="brand-accent">DSA</span></span>
+    </div>
+
+    <div class="overall-progress" id="overallProgress">
+      <div class="overall-progress-top">
+        <span class="overall-label">Overall</span>
+        <span class="overall-count" id="overallCount">000/000</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" id="overallBar"></div>
+      </div>
+    </div>
+
+    <nav class="topic-nav" id="topicNav"></nav>
+
+    <div class="sidebar-foot">
+      <button id="resetBtn" class="reset-btn">Reset progress</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search problems or patterns…" autocomplete="off">
+      </div>
+      <div class="topbar-actions">
+        <select id="difficultyFilter" class="filter-select">
+          <option value="all">All difficulties</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+    </header>
+
+    <div class="hero">
+      <h1>Pattern‑wise DSA sheet</h1>
+      <p>Stop grinding random problems. Master one pattern at a time, check things off as you go — your progress is saved right in this browser.</p>
+    </div>
+
+    <div id="content" class="content"></div>
+
+    <footer class="page-footer">
+      <p>Built for personal interview prep. © <span id="year"></span> Arun DSA.</p>
+    </footer>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
